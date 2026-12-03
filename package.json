@@ -1,0 +1,14 @@
+{
+  "name": "bpm-key-detect",
+  "version": "1.0.0",
+  "description": "Tempo (BPM) and musical key detection in plain JavaScript, with Camelot codes. No dependencies; browser and Node.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": ["index.js"],
+  "scripts": { "test": "node test.js" },
+  "keywords": ["bpm", "tempo", "key-detection", "music", "audio", "camelot", "dj", "web-audio", "beat-detection"],
+  "homepage": "https://soundbench.net/bpm-key-finder/",
+  "repository": { "type": "git", "url": "https://github.com/alanimanwe/bpm-key-detect.git" },
+  "license": "MIT"
+}
